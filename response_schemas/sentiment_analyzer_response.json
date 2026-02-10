@@ -1,0 +1,89 @@
+{
+  "agent_name": "Sentiment Analyzer",
+  "agent_id": "698aca468c5781e8ab1d7c58",
+  "agent_purpose": "Sentiment and emotion analysis of text",
+  "description": "Returns detailed sentiment analysis including overall sentiment, confidence score, polarity, emotion breakdown (joy, sadness, anger, fear, surprise, trust), subjectivity score, key phrases, and tone classification.",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "summary": "string",
+      "data": {
+        "overall_sentiment": "string",
+        "confidence": "number",
+        "polarity_score": "number",
+        "emotions": {
+          "joy": "number",
+          "sadness": "number",
+          "anger": "number",
+          "fear": "number",
+          "surprise": "number",
+          "trust": "number"
+        },
+        "subjectivity": "number",
+        "key_phrases": [
+          "any"
+        ],
+        "tone": "string"
+      }
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "error",
+    "result": {
+      "summary": "No text provided for sentiment analysis.",
+      "data": {
+        "overall_sentiment": "neutral",
+        "confidence": 0.0,
+        "polarity_score": 0.0,
+        "emotions": {
+          "joy": 0.0,
+          "sadness": 0.0,
+          "anger": 0.0,
+          "fear": 0.0,
+          "surprise": 0.0,
+          "trust": 0.0
+        },
+        "subjectivity": 0.0,
+        "key_phrases": [],
+        "tone": "neutral"
+      }
+    },
+    "metadata": {
+      "agent_name": "Sentiment Analyzer",
+      "timestamp": "2023-10-05T12:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-10T06:05:27.876068",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "error",
+    "result": {
+      "summary": "No text provided for sentiment analysis.",
+      "data": {
+        "overall_sentiment": "neutral",
+        "confidence": 0.0,
+        "polarity_score": 0.0,
+        "emotions": {
+          "joy": 0.0,
+          "sadness": 0.0,
+          "anger": 0.0,
+          "fear": 0.0,
+          "surprise": 0.0,
+          "trust": 0.0
+        },
+        "subjectivity": 0.0,
+        "key_phrases": [],
+        "tone": "neutral"
+      }
+    },
+    "metadata": {
+      "agent_name": "Sentiment Analyzer",
+      "timestamp": "2023-10-05T12:00:00Z"
+    }
+  }
+}

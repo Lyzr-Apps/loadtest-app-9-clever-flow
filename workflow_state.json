@@ -1,0 +1,49 @@
+{
+  "agents": [
+    {
+      "agent_id": "698aca328c5781e8ab1d7c57",
+      "name": "Document QA Agent",
+      "description": "Expert document analyst and question answerer that processes user questions against uploaded documents and provides accurate, detailed answers based on document content.",
+      "model": "openai/gpt-4o-mini",
+      "temperature": 0.3,
+      "top_p": 0.9,
+      "has_knowledge_base": true,
+      "rag_id": "698aca1560cd1fd2d988df43",
+      "rag_name": "documentqaknowledgebase3l0j",
+      "response_schema": "response_schemas/document_qa_agent_response.json"
+    },
+    {
+      "agent_id": "698aca468c5781e8ab1d7c58",
+      "name": "Sentiment Analyzer",
+      "description": "Expert sentiment and emotion analyst that analyzes text and provides detailed sentiment breakdowns including polarity, subjectivity, and emotional tone.",
+      "model": "openai/gpt-4o-mini",
+      "temperature": 0.2,
+      "top_p": 0.9,
+      "has_knowledge_base": false,
+      "response_schema": "response_schemas/sentiment_analyzer_response.json"
+    }
+  ],
+  "knowledge_bases": [
+    {
+      "rag_id": "698aca1560cd1fd2d988df43",
+      "rag_name": "documentqaknowledgebase3l0j",
+      "name": "Document QA Knowledge Base",
+      "description": "Knowledge base for storing and retrieving uploaded documents for the Document Q&A chatbot.",
+      "linked_agent_id": "698aca328c5781e8ab1d7c57"
+    }
+  ],
+  "workflow": {
+    "nodes": [
+      {"id": "input", "type": "Input", "label": "User Query", "nodeCategory": "input"},
+      {"id": "doc_qa_agent", "type": "Agent", "label": "Document QA Agent", "nodeCategory": "agent"},
+      {"id": "sentiment_agent", "type": "Agent", "label": "Sentiment Analyzer", "nodeCategory": "agent"},
+      {"id": "output", "type": "Output", "label": "Final Response with Sentiment", "nodeCategory": "end"}
+    ],
+    "edges": [
+      {"source": "input", "target": "doc_qa_agent"},
+      {"source": "input", "target": "sentiment_agent"},
+      {"source": "doc_qa_agent", "target": "output"},
+      {"source": "sentiment_agent", "target": "output"}
+    ]
+  }
+}

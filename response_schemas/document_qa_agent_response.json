@@ -1,0 +1,57 @@
+{
+  "agent_name": "Document QA Agent",
+  "agent_id": "698aca328c5781e8ab1d7c57",
+  "agent_purpose": "Document question answering - answers questions based on uploaded document content",
+  "description": "Returns document-based answers with confidence levels, source references, and a boolean indicating whether the answer was found in documents.",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "summary": "string",
+      "data": {
+        "answer": "string",
+        "confidence": "string",
+        "sources": "string",
+        "found_in_documents": "boolean"
+      }
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "error",
+    "result": {
+      "summary": "Sample responses cannot be provided.",
+      "data": {
+        "answer": "I'm unable to provide a sample response directly. However, I can assist you with questions or information based on the uploaded documents.",
+        "confidence": "high",
+        "sources": "N/A",
+        "found_in_documents": false
+      }
+    },
+    "metadata": {
+      "agent_name": "Document QA Agent",
+      "timestamp": "2023-10-04T12:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-10T06:05:23.147920",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "error",
+    "result": {
+      "summary": "Sample responses cannot be provided.",
+      "data": {
+        "answer": "I'm unable to provide a sample response directly. However, I can assist you with questions or information based on the uploaded documents.",
+        "confidence": "high",
+        "sources": "N/A",
+        "found_in_documents": false
+      }
+    },
+    "metadata": {
+      "agent_name": "Document QA Agent",
+      "timestamp": "2023-10-04T12:00:00Z"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "agent_name": "Sentiment Analyzer",
+  "agent_id": "698aca468c5781e8ab1d7c58",
+  "test_input": "I absolutely love how this new feature works! It has completely transformed our workflow and made everything so much easier. The team is thrilled with the results.",
+  "response": {
+    "status": "success",
+    "result": {
+      "summary": "The sentiment is overwhelmingly positive, showcasing enthusiasm for the new feature's impact on workflow.",
+      "data": {
+        "overall_sentiment": "positive",
+        "confidence": 0.95,
+        "polarity_score": 0.9,
+        "emotions": {
+          "joy": 0.9,
+          "sadness": 0.0,
+          "anger": 0.0,
+          "fear": 0.0,
+          "surprise": 0.1,
+          "trust": 0.8
+        },
+        "subjectivity": 0.7,
+        "key_phrases": [
+          "absolutely love",
+          "completely transformed",
+          "made everything so much easier",
+          "team is thrilled"
+        ],
+        "tone": "emotional"
+      }
+    },
+    "metadata": {
+      "agent_name": "Sentiment Analyzer",
+      "timestamp": "2023-10-07T12:00:00Z"
+    }
+  },
+  "field_types": {
+    "result.summary": "string",
+    "result.data": "object",
+    "result.data.overall_sentiment": "string",
+    "result.data.confidence": "number",
+    "result.data.polarity_score": "number",
+    "result.data.emotions": "object",
+    "result.data.emotions.joy": "number",
+    "result.data.emotions.sadness": "number",
+    "result.data.emotions.anger": "number",
+    "result.data.emotions.fear": "number",
+    "result.data.emotions.surprise": "number",
+    "result.data.emotions.trust": "number",
+    "result.data.subjectivity": "number",
+    "result.data.key_phrases": "array",
+    "result.data.tone": "string"
+  },
+  "status": "passed",
+  "timestamp": "2026-02-10T00:00:00Z"
+}

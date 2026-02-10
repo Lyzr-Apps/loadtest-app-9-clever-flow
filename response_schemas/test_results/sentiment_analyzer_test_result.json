@@ -1,0 +1,41 @@
+{
+  "agent_name": "Sentiment Analyzer",
+  "agent_id": "698aca468c5781e8ab1d7c58",
+  "test_message": "I absolutely love how this new feature works! It has completely transformed our workflow and made everything so much easier. The team is thrilled with the results.",
+  "expected_purpose": "Sentiment and emotion analysis of text",
+  "timestamp": "2026-02-10T06:04:54.604426",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "summary": "The sentiment is overwhelmingly positive, showcasing enthusiasm for the new feature's impact on workflow.",
+      "data": {
+        "overall_sentiment": "positive",
+        "confidence": 0.95,
+        "polarity_score": 0.9,
+        "emotions": {
+          "joy": 0.9,
+          "sadness": 0.0,
+          "anger": 0.0,
+          "fear": 0.0,
+          "surprise": 0.1,
+          "trust": 0.8
+        },
+        "subjectivity": 0.7,
+        "key_phrases": [
+          "absolutely love",
+          "completely transformed",
+          "made everything so much easier",
+          "team is thrilled"
+        ],
+        "tone": "emotional"
+      }
+    },
+    "metadata": {
+      "agent_name": "Sentiment Analyzer",
+      "timestamp": "2023-10-07T12:00:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"summary\": \"The sentiment is overwhelmingly positive, showcasing enthusiasm for the new feature's impact on workflow.\",\n    \"data\": {\n      \"overall_sentiment\": \"positive\",\n      \"confidence\": 0.95,\n      \"polarity_score\": 0.9,\n      \"emotions\": {\n        \"joy\": 0.9,\n        \"sadness\": 0.0,\n        \"anger\": 0.0,\n        \"fear\": 0.0,\n        \"surprise\": 0.1,\n        \"trust\": 0.8\n      },\n      \"subjectivity\": 0.7,\n      \"key_phrases\": [\"absolutely love\", \"completely transformed\", \"made everything so much easier\", \"team is thrilled\"],\n      \"tone\": \"emotional\"\n    }\n  },\n  \"metadata\": {\"agent_name\": \"Sentiment Analyzer\", \"timestamp\": \"2023-10-07T12:00:00Z\"}\n}"
+}
